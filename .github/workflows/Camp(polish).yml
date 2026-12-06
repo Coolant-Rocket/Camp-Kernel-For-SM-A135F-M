@@ -1,4 +1,4 @@
-name: Build Camp Kernel TEST CIP (A135F)
+name: Build Camp Kernel CIP SukiSu (A135F)
 
 # Camp - Samsung Galaxy A13 (SM-A135F, Exynos850), non-GKI 4.19.325 + Optional CIP (-st / -st-rc / -cip) Merge
 # Kernel tree: cloned from GitHub (inputs below)
