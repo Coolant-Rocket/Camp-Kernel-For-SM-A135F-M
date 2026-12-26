@@ -541,7 +541,7 @@ jobs:
 
           ln -sfn ../NoMount/kernel/src fs/nomount
           grep -q 'nomount/' fs/Makefile || printf '\nobj-$(CONFIG_NOMOUNT) += nomount/\n' >> fs/Makefile
-          if ! grep -q 'source "fs/nomount/Kconfig"' fs/Kco nfig; then
+          if ! grep -q 'source "fs/nomount/Kconfig"' fs/Kconfig; then
             awk '
               /^endmenu/ { last_match = NR }
               { lines[NR] = $0 }
